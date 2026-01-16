@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mert Ateş Döksöz | Web Developer</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <input type="checkbox" id="dark-mode-toggle">
+
+    <div class="sss">
+        <nav>
+            <div class="logo"><h2 class="text-white">Mert Ateş</h2></div>
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="hakkimda.html">Hakkımda</a></li>
+                <li><a href="galeri.html">Galeri</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+                <li><label for="dark-mode-toggle" class="mode-label"></label></li>
+            </ul>
+        </nav>
+
+        <div class="container text-center">
+            <header class="py-5">
+                <h1 class="display-4">Hoş Geldin!</h1>
+                <p class="lead">Sağlık disiplini ile kodlama mantığının buluştuğu yer.</p>
+                <img src="foto1 (6).jpg" alt="Mert" class="rounded-circle shadow" style="width: 150px; height: 150px; object-fit: cover;">
+            </header>
+
+            <button type="button" class="btn btn-primary mb-5" data-bs-toggle="modal" data-bs-target="#welcomeModal">
+                Vizyonumu Gör
+            </button>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 p-3">
+                        <h3>Disiplinli Çalışma</h3>
+                        <p>Sağlık kökenli olmamın getirdiği titizliği koda yansıtıyorum.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 p-3">
+                        <h3>Modern Vizyon</h3>
+                        <p>Temiz kod yapısı ve kullanıcı dostu arayüzler önceliğimdir.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 p-3">
+                        <h3>Hızlı Gelişim</h3>
+                        <p>KMÜ Bilgisayar Programcılığı ile sürekli öğreniyorum.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer><p>&copy; 2025 Mert Ateş Döksöz.</p></footer>
+    </div>
+
+    <div class="modal fade" id="welcomeModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content text-dark">
+                <div class="modal-header">
+                    <h5 class="modal-title">Gelecek Hedeflerim</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    Full Stack Web Developer olma yolunda her gün yeni teknolojiler keşfediyorum.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+:root {
+    --bg-color: #f4f7f6;
+    --text-color: #3b3a7a;
+    --nav-bg: #2f2e57;
+    --accent-color: #28a9ff;
+    --card-bg: #fff;
+    --footer-bg: #0b2c4d;
+    --footer-text: #fff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+#dark-mode-toggle:checked ~ .sss,
+#dark-mode-toggle:checked ~ .content-wrapper {
+    --bg-color: #121212;
+    --text-color: #e0e0e0;
+    --nav-bg: #1e1e1e;
+    --accent-color: #3498db;
+    --card-bg: #2d2d2d;
+}
+
+#dark-mode-toggle {
+    display: none;
+}
+
+.mode-label {
+    cursor: pointer;
+    padding: 5px 15px;
+    background-color: var(--accent-color);
+    color: white;
+    border-radius: 20px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.mode-label::after {
+    content: "🌙 Gece";
+}
+
+#dark-mode-toggle:checked ~ * .mode-label::after {
+    content: "☀️ Gündüz";
+}
+
+.sss, .content-wrapper {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    transition: background-color 0.3s;
+}
+
+nav {
+    background-color: var(--nav-bg);
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    flex: 1;
+}
+
+.card {
+    background-color: var(--card-bg) !important;
+    color: var(--text-color) !important;
+    border: none !important;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+footer {
+    background-color: var(--footer-bg);
+    color: var(--footer-text);
+    text-align: center;
+    padding: 20px;
+}
